@@ -52,7 +52,7 @@
 
 <h2 align="center">🏢 Quote of the Day: The Office 🏢</h2>
 <blockquote>
-When the son of the deposed king of Nigeria emails you directly, asking for help, you help! His father ran the freaking country! OK?
+I know it’s illegal in Pennsylvania, but it’s for charity, and I consider myself a great philanderer.
   <p></p>
 <p>- Michael Scott</p>
 </blockquote>
