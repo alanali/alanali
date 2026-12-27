@@ -52,7 +52,7 @@
 
 <h2 align="center">🏢 Quote of the Day: The Office 🏢</h2>
 <blockquote>
-I don’t come up with this stuff, I just forward it along. You wouldn’t arrest the guy who was just passing drugs from one guy to another.
+I saved a life. My own. Am I a hero?… I really can’t say, but yes!
   <p></p>
 <p>- Michael Scott</p>
 </blockquote>
